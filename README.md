@@ -1,5 +1,5 @@
 ---
-# Desenvolvimento de um Jogo da Velha com React: Passo a passo
+# Desenvolvimento de um Jogo da Velha com React: Passo a Passo
 ## 1. Componente Inicial
 O ponto de partida é criar um componente para que haja um primeiro quadrado do tabuleiro, que servirá de base para formar a grid com os próximos.
 
@@ -107,7 +107,7 @@ function handleClick(i) {
 *   **`xIsNext ? "X" : "O"`**: Um operador ternário que decide qual símbolo colocar com base no booleano `xIsNext`.
 *   **`setXIsNext(!xIsNext)`**: Inverte o valor booleano para a próxima rodada.
 
-### 7. Histórico de Jogadas (Time Travel)
+### 7. Implementação do Histórico de Jogadas
 Para o histórico, o estado é elevado uma última vez para um componente `Game`.
 
 ```javascript
